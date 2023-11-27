@@ -1,3 +1,5 @@
+# 🧭 Navigation
+
 ## 🏠 Home
 
 > [📦 Inhoud](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%F0%9F%93%A6-Inhoud)
