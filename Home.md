@@ -8,11 +8,11 @@ Benieuwd naar het eindresultaat? Klik [hier](https://itsvalyria.github.io/look-a
 
 ## 🧭 Navigatie
 
-## 🏠 Home
+### 🏠 Home
 
 > [📦 Inhoud](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%F0%9F%93%A6-Inhoud)
 
-## 🌱 Development Lifecycle
+### 🌱 Development Lifecycle
 
 > [🧐 Analyseren](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%F0%9F%A7%90-Analyseren) <br>
 > [✍🏻 Ontwerpen](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%E2%9C%8D%F0%9F%8F%BB-Ontwerpen) <br>
@@ -20,7 +20,7 @@ Benieuwd naar het eindresultaat? Klik [hier](https://itsvalyria.github.io/look-a
 > [🔨 Integreren](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%F0%9F%94%A8-Integreren) <br>
 > [🧪 Testen](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%F0%9F%A7%AA-Testen)
 
-## 📝 Reflectie & Review
+### 📝 Reflectie & Review
 
 > [✨ Review](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%E2%9C%A8-Review) <br>
 > [❓ Leervragen](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%E2%9D%93-Leervragen)
