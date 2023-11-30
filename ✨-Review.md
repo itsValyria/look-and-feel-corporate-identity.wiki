@@ -1,6 +1,6 @@
 # 📅 30-11-2023 | Sprint Review
 
-Vandaag om 10:00 hebben wij de sprint review gehad, met Myrna, een collega van haar en iemand van de HvA die projecten koppelt. Van hen heb ik de volgende feedback gekregen:
+Vandaag om 10:00 hebben wij de sprint review gehad, met Myrna, een collega van haar en Katja Postman, die projecten koppelt. Van hen heb ik de volgende feedback gekregen:
 
 * Het ziet er al goed en volledig uit, je hebt het volledig plaatje al in beeld.
 * De foto die je gebruikt geeft echt een beeld bij het initiatief en maakt het heel aanspreekbaar.
