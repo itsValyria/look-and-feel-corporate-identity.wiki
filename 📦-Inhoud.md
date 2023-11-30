@@ -25,4 +25,4 @@ Benieuwd naar het eindresultaat? Klik [hier](https://itsvalyria.github.io/look-a
 > [✨ Review](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%E2%9C%A8-Review) <br>
 > [❓ Leervragen](https://github.com/itsValyria/look-and-feel-corporate-identity/wiki/%E2%9D%93-Leervragen)
 
-
+![Sprint_4_-_POS](https://github.com/itsValyria/look-and-feel-corporate-identity/assets/76444716/35919402-0252-436e-aa18-e6014be4281a)
