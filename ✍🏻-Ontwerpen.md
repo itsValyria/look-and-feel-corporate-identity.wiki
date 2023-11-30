@@ -4,10 +4,10 @@ Net als in mijn vorige project, [all-human-accessible-website](https://github.co
 
 Hieronder staan de schetsen voor deze web page:
 
-TODO: Schetsen
+![image](https://github.com/itsValyria/look-and-feel-corporate-identity/assets/76444716/c3688726-96c2-48b0-aa6b-4a7e169a27a5)
 
 # 📅 21-11-2023 | Media Query Design
 
 Ook deze site moet bereikbaar zijn vanaf alle soorten apparaten, en daarom heb ik de volgende media queries geschetst:
 
-TODO: Schetsen
+![image](https://github.com/itsValyria/look-and-feel-corporate-identity/assets/76444716/6d06f00a-cc3e-421a-90dd-785901382fe2)
