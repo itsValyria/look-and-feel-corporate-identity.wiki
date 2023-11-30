@@ -112,7 +112,7 @@ Vandaag heb ik de mobiele versie van de site af gemaakt. Ik ben voor een wat and
 
 Jeeej, de site is eindelijk responsive. Dit betekent dat hij op zowel mobiel, tabet, laptop en desktop goed te bekijken en te lezen is. Hieronder een mooie visual van hoe dat er dan uit ziet:
 
-!TODO Poster Visual
+![Sprint_4_-_POS](https://github.com/itsValyria/look-and-feel-corporate-identity/assets/76444716/35919402-0252-436e-aa18-e6014be4281a)
 
 Hieronder kun je zien welke **Media Queries** ik heb gebruikt om deze site responsive te maken. <br>
 Ik heb vooral dingen als ```font-size``` aangepast, verder waren er eigenlijk niet heel veel veranderingen bij elke Media Query.
